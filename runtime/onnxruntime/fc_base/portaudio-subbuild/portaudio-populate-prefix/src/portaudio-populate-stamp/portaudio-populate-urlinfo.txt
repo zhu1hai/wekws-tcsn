@@ -1,0 +1,12 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The download step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+method=url
+command=/home/zhuhai/github/cmake-3.27.1-linux-x86_64/bin/cmake;-P;/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-subbuild/portaudio-populate-prefix/src/portaudio-populate-stamp/download-portaudio-populate.cmake;COMMAND;/home/zhuhai/github/cmake-3.27.1-linux-x86_64/bin/cmake;-P;/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-subbuild/portaudio-populate-prefix/src/portaudio-populate-stamp/verify-portaudio-populate.cmake;COMMAND;/home/zhuhai/github/cmake-3.27.1-linux-x86_64/bin/cmake;-P;/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-subbuild/portaudio-populate-prefix/src/portaudio-populate-stamp/extract-portaudio-populate.cmake
+source_dir=/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-src
+work_dir=/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base
+url(s)=https://github.com/PortAudio/portaudio/archive/refs/tags/v19.7.0.tar.gz
+hash=SHA256=5af29ba58bbdbb7bbcefaaecc77ec8fc413f0db6f4c4e286c40c3e1b83174fa0
+no_extract=
+

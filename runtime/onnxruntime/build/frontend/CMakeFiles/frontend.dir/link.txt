@@ -1,0 +1,2 @@
+/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-ar qc libfrontend.a CMakeFiles/frontend.dir/feature_pipeline.cc.o CMakeFiles/frontend.dir/fft.cc.o
+/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-ranlib libfrontend.a

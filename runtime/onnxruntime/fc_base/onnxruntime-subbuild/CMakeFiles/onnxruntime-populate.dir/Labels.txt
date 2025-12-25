@@ -1,0 +1,14 @@
+# Target labels
+ onnxruntime-populate
+# Source files and their labels
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/CMakeFiles/onnxruntime-populate
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/CMakeFiles/onnxruntime-populate.rule
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/CMakeFiles/onnxruntime-populate-complete.rule
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-build.rule
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-configure.rule
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-download.rule
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-install.rule
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-mkdir.rule
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-patch.rule
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-test.rule
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-update.rule

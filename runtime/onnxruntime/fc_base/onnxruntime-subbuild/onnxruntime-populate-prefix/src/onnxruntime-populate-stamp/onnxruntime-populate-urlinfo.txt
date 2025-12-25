@@ -1,0 +1,12 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The download step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+method=url
+command=/home/zhuhai/github/cmake-3.27.1-linux-x86_64/bin/cmake;-P;/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/download-onnxruntime-populate.cmake;COMMAND;/home/zhuhai/github/cmake-3.27.1-linux-x86_64/bin/cmake;-P;/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/verify-onnxruntime-populate.cmake;COMMAND;/home/zhuhai/github/cmake-3.27.1-linux-x86_64/bin/cmake;-P;/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/extract-onnxruntime-populate.cmake
+source_dir=/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-src
+work_dir=/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base
+url(s)=https://github.com/microsoft/onnxruntime/releases/download/v1.12.0/onnxruntime-linux-aarch64-1.12.0.tgz
+hash=SHA256=5820d9f343df73c63b6b2b174a1ff62575032e171c9564bcf92060f46827d0ac
+no_extract=
+

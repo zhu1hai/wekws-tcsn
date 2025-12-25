@@ -1,0 +1,13 @@
+include_directories(${CMAKE_CURRENT_SOURCE_DIR}/../../onnxruntime/3rd/ixwebsocket/include/)
+link_directories(${CMAKE_CURRENT_SOURCE_DIR}/../../onnxruntime/3rd/ixwebsocket/lib/)
+add_executable(kws_main kws_main.cc)
+target_link_libraries(kws_main PUBLIC onnxruntime frontend kws vad vqe)
+
+add_executable(stream_kws_main stream_kws_main.cc)
+target_link_libraries(stream_kws_main PUBLIC onnxruntime frontend kws vad vqe portaudio_static libixwebsocket.a ssl crypto z)
+add_executable(asr_online asr_online.cc)
+target_link_libraries(asr_online onnxruntime frontend kws vad vqe portaudio_static libixwebsocket.a ssl crypto z)
+add_executable(vui_test vui_test.cc vui.cc)
+target_link_libraries(vui_test onnxruntime frontend kws vad vqe portaudio_static libixwebsocket.a ssl crypto z)
+add_executable(vui_test_c vui_test_c.c)
+target_link_libraries(vui_test_c vui onnxruntime portaudio_static ixwebsocket ssl crypto z)

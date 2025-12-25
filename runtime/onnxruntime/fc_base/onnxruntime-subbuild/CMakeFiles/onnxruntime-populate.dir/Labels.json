@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/CMakeFiles/onnxruntime-populate"
+		},
+		{
+			"file" : "/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/CMakeFiles/onnxruntime-populate.rule"
+		},
+		{
+			"file" : "/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/CMakeFiles/onnxruntime-populate-complete.rule"
+		},
+		{
+			"file" : "/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-build.rule"
+		},
+		{
+			"file" : "/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-configure.rule"
+		},
+		{
+			"file" : "/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-download.rule"
+		},
+		{
+			"file" : "/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-install.rule"
+		},
+		{
+			"file" : "/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-mkdir.rule"
+		},
+		{
+			"file" : "/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-patch.rule"
+		},
+		{
+			"file" : "/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-test.rule"
+		},
+		{
+			"file" : "/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"onnxruntime-populate"
+		],
+		"name" : "onnxruntime-populate"
+	}
+}

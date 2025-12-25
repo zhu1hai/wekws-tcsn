@@ -1,0 +1,978 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineSystem.cmake:211 (message)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      The system is: Linux - 5.4.0-150-generic - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-gcc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/3.27.1/CompilerIdC/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-g++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/3.27.1/CompilerIdCXX/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-1sL4oP"
+      binary: "/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-1sL4oP"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-1sL4oP'
+        
+        Run Build Command(s): /home/zhuhai/github/cmake-3.27.1-linux-x86_64/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_4b9f7/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_4b9f7.dir/build.make CMakeFiles/cmTC_4b9f7.dir/build
+        make[1]: Entering directory '/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-1sL4oP'
+        Building C object CMakeFiles/cmTC_4b9f7.dir/CMakeCCompilerABI.c.o
+        /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-gcc   -v -o CMakeFiles/cmTC_4b9f7.dir/CMakeCCompilerABI.c.o -c /home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/bin/aarch64-buildroot-linux-gnu-gcc.br_real
+        Target: aarch64-buildroot-linux-gnu
+        Configured with: ./configure --prefix=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --sysconfdir=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/etc --enable-static --target=aarch64-buildroot-linux-gnu --with-sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --enable-__cxa_atexit --with-gnu-ld --disable-libssp --disable-multilib --disable-decimal-float --with-gmp=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpc=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpfr=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-pkgversion='Buildroot 2018.02-rc3-00393-g00b5f43b' --with-bugurl=http://bugs.buildroot.net/ --disable-libquadmath --enable-tls --enable-threads --without-isl --without-cloog --with-abi=lp64 --with-cpu=cortex-a55 --enable-languages=c,c++ --with-build-time-tools=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/bin --enable-shared --disable-libgomp
+        Thread model: posix
+        gcc version 9.3.0 (Buildroot 2018.02-rc3-00393-g00b5f43b) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4b9f7.dir/CMakeCCompilerABI.c.o' '-c' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64'
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/cc1 -quiet -v -isysroot /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot /home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeCCompilerABI.c -quiet -dumpbase CMakeCCompilerABI.c -mcpu=cortex-a55 -mlittle-endian -mabi=lp64 -auxbase-strip CMakeFiles/cmTC_4b9f7.dir/CMakeCCompilerABI.c.o -version -o /tmp/ccfTrF4W.s
+        GNU C17 (Buildroot 2018.02-rc3-00393-g00b5f43b) version 9.3.0 (aarch64-buildroot-linux-gnu)
+        	compiled by GNU C version 7.5.0, GMP version 6.1.2, MPFR version 3.1.6, MPC version 1.0.3, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/local/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include
+        End of search list.
+        GNU C17 (Buildroot 2018.02-rc3-00393-g00b5f43b) version 9.3.0 (aarch64-buildroot-linux-gnu)
+        	compiled by GNU C version 7.5.0, GMP version 6.1.2, MPFR version 3.1.6, MPC version 1.0.3, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: 8bb5b29ca8f7a95cc82bfa27daede47d
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4b9f7.dir/CMakeCCompilerABI.c.o' '-c' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64'
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/as -v -EL -march=armv8.2-a+fp16+rcpc+dotprod -mabi=lp64 -o CMakeFiles/cmTC_4b9f7.dir/CMakeCCompilerABI.c.o /tmp/ccfTrF4W.s
+        GNU assembler version 2.32 (aarch64-buildroot-linux-gnu) using BFD version (GNU Binutils) 2.32
+        COMPILER_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/
+        LIBRARY_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4b9f7.dir/CMakeCCompilerABI.c.o' '-c' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64'
+        Linking C executable cmTC_4b9f7
+        /home/zhuhai/github/cmake-3.27.1-linux-x86_64/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4b9f7.dir/link.txt --verbose=1
+        /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-gcc  -v CMakeFiles/cmTC_4b9f7.dir/CMakeCCompilerABI.c.o -o cmTC_4b9f7 
+        Using built-in specs.
+        COLLECT_GCC=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/bin/aarch64-buildroot-linux-gnu-gcc.br_real
+        COLLECT_LTO_WRAPPER=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/lto-wrapper
+        Target: aarch64-buildroot-linux-gnu
+        Configured with: ./configure --prefix=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --sysconfdir=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/etc --enable-static --target=aarch64-buildroot-linux-gnu --with-sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --enable-__cxa_atexit --with-gnu-ld --disable-libssp --disable-multilib --disable-decimal-float --with-gmp=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpc=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpfr=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-pkgversion='Buildroot 2018.02-rc3-00393-g00b5f43b' --with-bugurl=http://bugs.buildroot.net/ --disable-libquadmath --enable-tls --enable-threads --without-isl --without-cloog --with-abi=lp64 --with-cpu=cortex-a55 --enable-languages=c,c++ --with-build-time-tools=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/bin --enable-shared --disable-libgomp
+        Thread model: posix
+        gcc version 9.3.0 (Buildroot 2018.02-rc3-00393-g00b5f43b) 
+        COMPILER_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/
+        LIBRARY_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_4b9f7' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64'
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/collect2 -plugin /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/liblto_plugin.so -plugin-opt=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccvMTo8Z.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --eh-frame-hdr -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux -o cmTC_4b9f7 /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crt1.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crti.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtbegin.o -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib CMakeFiles/cmTC_4b9f7.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtend.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_4b9f7' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64'
+        make[1]: Leaving directory '/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-1sL4oP'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include]
+          add: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed]
+          add: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include]
+          add: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include]
+        end of search list found
+        collapse include dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include]
+        collapse include dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed]
+        collapse include dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/include]
+        collapse include dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include]
+        implicit include dirs: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/include;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCompilerABI.cmake:152 (message)"
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(aarch64-buildroot-linux-gnu-ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-1sL4oP']
+        ignore line: []
+        ignore line: [Run Build Command(s): /home/zhuhai/github/cmake-3.27.1-linux-x86_64/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_4b9f7/fast]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_4b9f7.dir/build.make CMakeFiles/cmTC_4b9f7.dir/build]
+        ignore line: [make[1]: Entering directory '/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-1sL4oP']
+        ignore line: [Building C object CMakeFiles/cmTC_4b9f7.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-gcc   -v -o CMakeFiles/cmTC_4b9f7.dir/CMakeCCompilerABI.c.o -c /home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/bin/aarch64-buildroot-linux-gnu-gcc.br_real]
+        ignore line: [Target: aarch64-buildroot-linux-gnu]
+        ignore line: [Configured with: ./configure --prefix=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --sysconfdir=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/etc --enable-static --target=aarch64-buildroot-linux-gnu --with-sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --enable-__cxa_atexit --with-gnu-ld --disable-libssp --disable-multilib --disable-decimal-float --with-gmp=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpc=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpfr=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-pkgversion='Buildroot 2018.02-rc3-00393-g00b5f43b' --with-bugurl=http://bugs.buildroot.net/ --disable-libquadmath --enable-tls --enable-threads --without-isl --without-cloog --with-abi=lp64 --with-cpu=cortex-a55 --enable-languages=c,c++ --with-build-time-tools=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/bin --enable-shared --disable-libgomp]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 9.3.0 (Buildroot 2018.02-rc3-00393-g00b5f43b) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4b9f7.dir/CMakeCCompilerABI.c.o' '-c' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64']
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/cc1 -quiet -v -isysroot /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot /home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeCCompilerABI.c -quiet -dumpbase CMakeCCompilerABI.c -mcpu=cortex-a55 -mlittle-endian -mabi=lp64 -auxbase-strip CMakeFiles/cmTC_4b9f7.dir/CMakeCCompilerABI.c.o -version -o /tmp/ccfTrF4W.s]
+        ignore line: [GNU C17 (Buildroot 2018.02-rc3-00393-g00b5f43b) version 9.3.0 (aarch64-buildroot-linux-gnu)]
+        ignore line: [	compiled by GNU C version 7.5.0  GMP version 6.1.2  MPFR version 3.1.6  MPC version 1.0.3  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/local/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include]
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed]
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include]
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C17 (Buildroot 2018.02-rc3-00393-g00b5f43b) version 9.3.0 (aarch64-buildroot-linux-gnu)]
+        ignore line: [	compiled by GNU C version 7.5.0  GMP version 6.1.2  MPFR version 3.1.6  MPC version 1.0.3  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: 8bb5b29ca8f7a95cc82bfa27daede47d]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4b9f7.dir/CMakeCCompilerABI.c.o' '-c' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64']
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/as -v -EL -march=armv8.2-a+fp16+rcpc+dotprod -mabi=lp64 -o CMakeFiles/cmTC_4b9f7.dir/CMakeCCompilerABI.c.o /tmp/ccfTrF4W.s]
+        ignore line: [GNU assembler version 2.32 (aarch64-buildroot-linux-gnu) using BFD version (GNU Binutils) 2.32]
+        ignore line: [COMPILER_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/]
+        ignore line: [LIBRARY_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4b9f7.dir/CMakeCCompilerABI.c.o' '-c' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64']
+        ignore line: [Linking C executable cmTC_4b9f7]
+        ignore line: [/home/zhuhai/github/cmake-3.27.1-linux-x86_64/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4b9f7.dir/link.txt --verbose=1]
+        ignore line: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-gcc  -v CMakeFiles/cmTC_4b9f7.dir/CMakeCCompilerABI.c.o -o cmTC_4b9f7 ]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/bin/aarch64-buildroot-linux-gnu-gcc.br_real]
+        ignore line: [COLLECT_LTO_WRAPPER=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/lto-wrapper]
+        ignore line: [Target: aarch64-buildroot-linux-gnu]
+        ignore line: [Configured with: ./configure --prefix=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --sysconfdir=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/etc --enable-static --target=aarch64-buildroot-linux-gnu --with-sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --enable-__cxa_atexit --with-gnu-ld --disable-libssp --disable-multilib --disable-decimal-float --with-gmp=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpc=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpfr=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-pkgversion='Buildroot 2018.02-rc3-00393-g00b5f43b' --with-bugurl=http://bugs.buildroot.net/ --disable-libquadmath --enable-tls --enable-threads --without-isl --without-cloog --with-abi=lp64 --with-cpu=cortex-a55 --enable-languages=c,c++ --with-build-time-tools=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/bin --enable-shared --disable-libgomp]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 9.3.0 (Buildroot 2018.02-rc3-00393-g00b5f43b) ]
+        ignore line: [COMPILER_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/]
+        ignore line: [LIBRARY_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_4b9f7' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64']
+        link line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/collect2 -plugin /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/liblto_plugin.so -plugin-opt=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccvMTo8Z.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --eh-frame-hdr -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux -o cmTC_4b9f7 /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crt1.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crti.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtbegin.o -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib CMakeFiles/cmTC_4b9f7.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtend.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crtn.o]
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccvMTo8Z.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [--sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib/ld-linux-aarch64.so.1] ==> ignore
+          arg [-X] ==> ignore
+          arg [-EL] ==> ignore
+          arg [-maarch64linux] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_4b9f7] ==> ignore
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crt1.o] ==> obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crt1.o]
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crti.o] ==> obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crti.o]
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtbegin.o] ==> obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtbegin.o]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib]
+          arg [CMakeFiles/cmTC_4b9f7.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtend.o] ==> obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtend.o]
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crtn.o] ==> obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crtn.o]
+        collapse obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crt1.o] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crt1.o]
+        collapse obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crti.o] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crti.o]
+        collapse obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crtn.o] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crtn.o]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/lib64]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib64]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/lib]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib]
+        implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
+        implicit objs: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crt1.o;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crti.o;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtbegin.o;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtend.o;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crtn.o]
+        implicit dirs: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/lib64;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib64;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/lib;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-2Aa0yL"
+      binary: "/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-2Aa0yL"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-2Aa0yL'
+        
+        Run Build Command(s): /home/zhuhai/github/cmake-3.27.1-linux-x86_64/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_570d9/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_570d9.dir/build.make CMakeFiles/cmTC_570d9.dir/build
+        make[1]: Entering directory '/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-2Aa0yL'
+        Building CXX object CMakeFiles/cmTC_570d9.dir/CMakeCXXCompilerABI.cpp.o
+        /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-g++   -v -o CMakeFiles/cmTC_570d9.dir/CMakeCXXCompilerABI.cpp.o -c /home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/bin/aarch64-buildroot-linux-gnu-g++.br_real
+        Target: aarch64-buildroot-linux-gnu
+        Configured with: ./configure --prefix=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --sysconfdir=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/etc --enable-static --target=aarch64-buildroot-linux-gnu --with-sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --enable-__cxa_atexit --with-gnu-ld --disable-libssp --disable-multilib --disable-decimal-float --with-gmp=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpc=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpfr=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-pkgversion='Buildroot 2018.02-rc3-00393-g00b5f43b' --with-bugurl=http://bugs.buildroot.net/ --disable-libquadmath --enable-tls --enable-threads --without-isl --without-cloog --with-abi=lp64 --with-cpu=cortex-a55 --enable-languages=c,c++ --with-build-time-tools=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/bin --enable-shared --disable-libgomp
+        Thread model: posix
+        gcc version 9.3.0 (Buildroot 2018.02-rc3-00393-g00b5f43b) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_570d9.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64'
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/cc1plus -quiet -v -isysroot /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot -D_GNU_SOURCE /home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpbase CMakeCXXCompilerABI.cpp -mcpu=cortex-a55 -mlittle-endian -mabi=lp64 -auxbase-strip CMakeFiles/cmTC_570d9.dir/CMakeCXXCompilerABI.cpp.o -version -o /tmp/ccRl3U22.s
+        GNU C++14 (Buildroot 2018.02-rc3-00393-g00b5f43b) version 9.3.0 (aarch64-buildroot-linux-gnu)
+        	compiled by GNU C version 7.5.0, GMP version 6.1.2, MPFR version 3.1.6, MPC version 1.0.3, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/local/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0/aarch64-buildroot-linux-gnu
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0/backward
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include
+        End of search list.
+        GNU C++14 (Buildroot 2018.02-rc3-00393-g00b5f43b) version 9.3.0 (aarch64-buildroot-linux-gnu)
+        	compiled by GNU C version 7.5.0, GMP version 6.1.2, MPFR version 3.1.6, MPC version 1.0.3, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: 43dd62d5ac5fe5b6d95341f4abef67d7
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_570d9.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64'
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/as -v -EL -march=armv8.2-a+fp16+rcpc+dotprod -mabi=lp64 -o CMakeFiles/cmTC_570d9.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccRl3U22.s
+        GNU assembler version 2.32 (aarch64-buildroot-linux-gnu) using BFD version (GNU Binutils) 2.32
+        COMPILER_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/
+        LIBRARY_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_570d9.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64'
+        Linking CXX executable cmTC_570d9
+        /home/zhuhai/github/cmake-3.27.1-linux-x86_64/bin/cmake -E cmake_link_script CMakeFiles/cmTC_570d9.dir/link.txt --verbose=1
+        /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-g++  -v CMakeFiles/cmTC_570d9.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_570d9 
+        Using built-in specs.
+        COLLECT_GCC=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/bin/aarch64-buildroot-linux-gnu-g++.br_real
+        COLLECT_LTO_WRAPPER=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/lto-wrapper
+        Target: aarch64-buildroot-linux-gnu
+        Configured with: ./configure --prefix=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --sysconfdir=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/etc --enable-static --target=aarch64-buildroot-linux-gnu --with-sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --enable-__cxa_atexit --with-gnu-ld --disable-libssp --disable-multilib --disable-decimal-float --with-gmp=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpc=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpfr=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-pkgversion='Buildroot 2018.02-rc3-00393-g00b5f43b' --with-bugurl=http://bugs.buildroot.net/ --disable-libquadmath --enable-tls --enable-threads --without-isl --without-cloog --with-abi=lp64 --with-cpu=cortex-a55 --enable-languages=c,c++ --with-build-time-tools=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/bin --enable-shared --disable-libgomp
+        Thread model: posix
+        gcc version 9.3.0 (Buildroot 2018.02-rc3-00393-g00b5f43b) 
+        COMPILER_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/
+        LIBRARY_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_570d9' '-shared-libgcc' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64'
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/collect2 -plugin /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/liblto_plugin.so -plugin-opt=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccLM6lc9.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --eh-frame-hdr -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux -o cmTC_570d9 /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crt1.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crti.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtbegin.o -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib CMakeFiles/cmTC_570d9.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtend.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_570d9' '-shared-libgcc' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64'
+        make[1]: Leaving directory '/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-2Aa0yL'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0]
+          add: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0/aarch64-buildroot-linux-gnu]
+          add: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0/backward]
+          add: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include]
+          add: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed]
+          add: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include]
+          add: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include]
+        end of search list found
+        collapse include dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/include/c++/9.3.0]
+        collapse include dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0/aarch64-buildroot-linux-gnu] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/include/c++/9.3.0/aarch64-buildroot-linux-gnu]
+        collapse include dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0/backward] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/include/c++/9.3.0/backward]
+        collapse include dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include]
+        collapse include dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed]
+        collapse include dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/include]
+        collapse include dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include]
+        implicit include dirs: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/include/c++/9.3.0;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/include/c++/9.3.0/aarch64-buildroot-linux-gnu;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/include/c++/9.3.0/backward;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/include;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCompilerABI.cmake:152 (message)"
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(aarch64-buildroot-linux-gnu-ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-2Aa0yL']
+        ignore line: []
+        ignore line: [Run Build Command(s): /home/zhuhai/github/cmake-3.27.1-linux-x86_64/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_570d9/fast]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_570d9.dir/build.make CMakeFiles/cmTC_570d9.dir/build]
+        ignore line: [make[1]: Entering directory '/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-2Aa0yL']
+        ignore line: [Building CXX object CMakeFiles/cmTC_570d9.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-g++   -v -o CMakeFiles/cmTC_570d9.dir/CMakeCXXCompilerABI.cpp.o -c /home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/bin/aarch64-buildroot-linux-gnu-g++.br_real]
+        ignore line: [Target: aarch64-buildroot-linux-gnu]
+        ignore line: [Configured with: ./configure --prefix=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --sysconfdir=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/etc --enable-static --target=aarch64-buildroot-linux-gnu --with-sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --enable-__cxa_atexit --with-gnu-ld --disable-libssp --disable-multilib --disable-decimal-float --with-gmp=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpc=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpfr=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-pkgversion='Buildroot 2018.02-rc3-00393-g00b5f43b' --with-bugurl=http://bugs.buildroot.net/ --disable-libquadmath --enable-tls --enable-threads --without-isl --without-cloog --with-abi=lp64 --with-cpu=cortex-a55 --enable-languages=c,c++ --with-build-time-tools=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/bin --enable-shared --disable-libgomp]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 9.3.0 (Buildroot 2018.02-rc3-00393-g00b5f43b) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_570d9.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64']
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/cc1plus -quiet -v -isysroot /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot -D_GNU_SOURCE /home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpbase CMakeCXXCompilerABI.cpp -mcpu=cortex-a55 -mlittle-endian -mabi=lp64 -auxbase-strip CMakeFiles/cmTC_570d9.dir/CMakeCXXCompilerABI.cpp.o -version -o /tmp/ccRl3U22.s]
+        ignore line: [GNU C++14 (Buildroot 2018.02-rc3-00393-g00b5f43b) version 9.3.0 (aarch64-buildroot-linux-gnu)]
+        ignore line: [	compiled by GNU C version 7.5.0  GMP version 6.1.2  MPFR version 3.1.6  MPC version 1.0.3  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/local/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0]
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0/aarch64-buildroot-linux-gnu]
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0/backward]
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include]
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed]
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include]
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C++14 (Buildroot 2018.02-rc3-00393-g00b5f43b) version 9.3.0 (aarch64-buildroot-linux-gnu)]
+        ignore line: [	compiled by GNU C version 7.5.0  GMP version 6.1.2  MPFR version 3.1.6  MPC version 1.0.3  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: 43dd62d5ac5fe5b6d95341f4abef67d7]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_570d9.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64']
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/as -v -EL -march=armv8.2-a+fp16+rcpc+dotprod -mabi=lp64 -o CMakeFiles/cmTC_570d9.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccRl3U22.s]
+        ignore line: [GNU assembler version 2.32 (aarch64-buildroot-linux-gnu) using BFD version (GNU Binutils) 2.32]
+        ignore line: [COMPILER_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/]
+        ignore line: [LIBRARY_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_570d9.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64']
+        ignore line: [Linking CXX executable cmTC_570d9]
+        ignore line: [/home/zhuhai/github/cmake-3.27.1-linux-x86_64/bin/cmake -E cmake_link_script CMakeFiles/cmTC_570d9.dir/link.txt --verbose=1]
+        ignore line: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-g++  -v CMakeFiles/cmTC_570d9.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_570d9 ]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/bin/aarch64-buildroot-linux-gnu-g++.br_real]
+        ignore line: [COLLECT_LTO_WRAPPER=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/lto-wrapper]
+        ignore line: [Target: aarch64-buildroot-linux-gnu]
+        ignore line: [Configured with: ./configure --prefix=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --sysconfdir=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/etc --enable-static --target=aarch64-buildroot-linux-gnu --with-sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --enable-__cxa_atexit --with-gnu-ld --disable-libssp --disable-multilib --disable-decimal-float --with-gmp=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpc=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpfr=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-pkgversion='Buildroot 2018.02-rc3-00393-g00b5f43b' --with-bugurl=http://bugs.buildroot.net/ --disable-libquadmath --enable-tls --enable-threads --without-isl --without-cloog --with-abi=lp64 --with-cpu=cortex-a55 --enable-languages=c,c++ --with-build-time-tools=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/bin --enable-shared --disable-libgomp]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 9.3.0 (Buildroot 2018.02-rc3-00393-g00b5f43b) ]
+        ignore line: [COMPILER_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/]
+        ignore line: [LIBRARY_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_570d9' '-shared-libgcc' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64']
+        link line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/collect2 -plugin /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/liblto_plugin.so -plugin-opt=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccLM6lc9.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --eh-frame-hdr -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux -o cmTC_570d9 /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crt1.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crti.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtbegin.o -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib CMakeFiles/cmTC_570d9.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtend.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crtn.o]
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccLM6lc9.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib/ld-linux-aarch64.so.1] ==> ignore
+          arg [-X] ==> ignore
+          arg [-EL] ==> ignore
+          arg [-maarch64linux] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_570d9] ==> ignore
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crt1.o] ==> obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crt1.o]
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crti.o] ==> obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crti.o]
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtbegin.o] ==> obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtbegin.o]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib]
+          arg [CMakeFiles/cmTC_570d9.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtend.o] ==> obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtend.o]
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crtn.o] ==> obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crtn.o]
+        collapse obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crt1.o] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crt1.o]
+        collapse obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crti.o] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crti.o]
+        collapse obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crtn.o] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crtn.o]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/lib64]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib64]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/lib]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crt1.o;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crti.o;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtbegin.o;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtend.o;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crtn.o]
+        implicit dirs: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/lib64;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib64;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/lib;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib]
+        implicit fwks: []
+      
+      
+...
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineSystem.cmake:211 (message)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      The system is: Linux - 5.4.0-150-generic - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-gcc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/3.27.1/CompilerIdC/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-g++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/3.27.1/CompilerIdCXX/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-4LFoRh"
+      binary: "/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-4LFoRh"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-4LFoRh'
+        
+        Run Build Command(s): /home/zhuhai/github/cmake-3.27.1-linux-x86_64/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_215fd/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_215fd.dir/build.make CMakeFiles/cmTC_215fd.dir/build
+        make[1]: Entering directory '/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-4LFoRh'
+        Building C object CMakeFiles/cmTC_215fd.dir/CMakeCCompilerABI.c.o
+        /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-gcc   -v -o CMakeFiles/cmTC_215fd.dir/CMakeCCompilerABI.c.o -c /home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/bin/aarch64-buildroot-linux-gnu-gcc.br_real
+        Target: aarch64-buildroot-linux-gnu
+        Configured with: ./configure --prefix=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --sysconfdir=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/etc --enable-static --target=aarch64-buildroot-linux-gnu --with-sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --enable-__cxa_atexit --with-gnu-ld --disable-libssp --disable-multilib --disable-decimal-float --with-gmp=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpc=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpfr=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-pkgversion='Buildroot 2018.02-rc3-00393-g00b5f43b' --with-bugurl=http://bugs.buildroot.net/ --disable-libquadmath --enable-tls --enable-threads --without-isl --without-cloog --with-abi=lp64 --with-cpu=cortex-a55 --enable-languages=c,c++ --with-build-time-tools=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/bin --enable-shared --disable-libgomp
+        Thread model: posix
+        gcc version 9.3.0 (Buildroot 2018.02-rc3-00393-g00b5f43b) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_215fd.dir/CMakeCCompilerABI.c.o' '-c' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64'
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/cc1 -quiet -v -isysroot /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot /home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeCCompilerABI.c -quiet -dumpbase CMakeCCompilerABI.c -mcpu=cortex-a55 -mlittle-endian -mabi=lp64 -auxbase-strip CMakeFiles/cmTC_215fd.dir/CMakeCCompilerABI.c.o -version -o /tmp/cc4EmEIk.s
+        GNU C17 (Buildroot 2018.02-rc3-00393-g00b5f43b) version 9.3.0 (aarch64-buildroot-linux-gnu)
+        	compiled by GNU C version 7.5.0, GMP version 6.1.2, MPFR version 3.1.6, MPC version 1.0.3, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/local/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include
+        End of search list.
+        GNU C17 (Buildroot 2018.02-rc3-00393-g00b5f43b) version 9.3.0 (aarch64-buildroot-linux-gnu)
+        	compiled by GNU C version 7.5.0, GMP version 6.1.2, MPFR version 3.1.6, MPC version 1.0.3, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: 8bb5b29ca8f7a95cc82bfa27daede47d
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_215fd.dir/CMakeCCompilerABI.c.o' '-c' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64'
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/as -v -EL -march=armv8.2-a+fp16+rcpc+dotprod -mabi=lp64 -o CMakeFiles/cmTC_215fd.dir/CMakeCCompilerABI.c.o /tmp/cc4EmEIk.s
+        GNU assembler version 2.32 (aarch64-buildroot-linux-gnu) using BFD version (GNU Binutils) 2.32
+        COMPILER_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/
+        LIBRARY_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_215fd.dir/CMakeCCompilerABI.c.o' '-c' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64'
+        Linking C executable cmTC_215fd
+        /home/zhuhai/github/cmake-3.27.1-linux-x86_64/bin/cmake -E cmake_link_script CMakeFiles/cmTC_215fd.dir/link.txt --verbose=1
+        /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-gcc  -v CMakeFiles/cmTC_215fd.dir/CMakeCCompilerABI.c.o -o cmTC_215fd 
+        Using built-in specs.
+        COLLECT_GCC=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/bin/aarch64-buildroot-linux-gnu-gcc.br_real
+        COLLECT_LTO_WRAPPER=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/lto-wrapper
+        Target: aarch64-buildroot-linux-gnu
+        Configured with: ./configure --prefix=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --sysconfdir=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/etc --enable-static --target=aarch64-buildroot-linux-gnu --with-sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --enable-__cxa_atexit --with-gnu-ld --disable-libssp --disable-multilib --disable-decimal-float --with-gmp=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpc=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpfr=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-pkgversion='Buildroot 2018.02-rc3-00393-g00b5f43b' --with-bugurl=http://bugs.buildroot.net/ --disable-libquadmath --enable-tls --enable-threads --without-isl --without-cloog --with-abi=lp64 --with-cpu=cortex-a55 --enable-languages=c,c++ --with-build-time-tools=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/bin --enable-shared --disable-libgomp
+        Thread model: posix
+        gcc version 9.3.0 (Buildroot 2018.02-rc3-00393-g00b5f43b) 
+        COMPILER_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/
+        LIBRARY_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_215fd' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64'
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/collect2 -plugin /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/liblto_plugin.so -plugin-opt=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccjy2ETi.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --eh-frame-hdr -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux -o cmTC_215fd /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crt1.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crti.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtbegin.o -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib CMakeFiles/cmTC_215fd.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtend.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_215fd' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64'
+        make[1]: Leaving directory '/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-4LFoRh'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include]
+          add: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed]
+          add: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include]
+          add: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include]
+        end of search list found
+        collapse include dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include]
+        collapse include dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed]
+        collapse include dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/include]
+        collapse include dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include]
+        implicit include dirs: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/include;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCompilerABI.cmake:152 (message)"
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(aarch64-buildroot-linux-gnu-ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-4LFoRh']
+        ignore line: []
+        ignore line: [Run Build Command(s): /home/zhuhai/github/cmake-3.27.1-linux-x86_64/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_215fd/fast]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_215fd.dir/build.make CMakeFiles/cmTC_215fd.dir/build]
+        ignore line: [make[1]: Entering directory '/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-4LFoRh']
+        ignore line: [Building C object CMakeFiles/cmTC_215fd.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-gcc   -v -o CMakeFiles/cmTC_215fd.dir/CMakeCCompilerABI.c.o -c /home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/bin/aarch64-buildroot-linux-gnu-gcc.br_real]
+        ignore line: [Target: aarch64-buildroot-linux-gnu]
+        ignore line: [Configured with: ./configure --prefix=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --sysconfdir=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/etc --enable-static --target=aarch64-buildroot-linux-gnu --with-sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --enable-__cxa_atexit --with-gnu-ld --disable-libssp --disable-multilib --disable-decimal-float --with-gmp=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpc=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpfr=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-pkgversion='Buildroot 2018.02-rc3-00393-g00b5f43b' --with-bugurl=http://bugs.buildroot.net/ --disable-libquadmath --enable-tls --enable-threads --without-isl --without-cloog --with-abi=lp64 --with-cpu=cortex-a55 --enable-languages=c,c++ --with-build-time-tools=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/bin --enable-shared --disable-libgomp]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 9.3.0 (Buildroot 2018.02-rc3-00393-g00b5f43b) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_215fd.dir/CMakeCCompilerABI.c.o' '-c' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64']
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/cc1 -quiet -v -isysroot /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot /home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeCCompilerABI.c -quiet -dumpbase CMakeCCompilerABI.c -mcpu=cortex-a55 -mlittle-endian -mabi=lp64 -auxbase-strip CMakeFiles/cmTC_215fd.dir/CMakeCCompilerABI.c.o -version -o /tmp/cc4EmEIk.s]
+        ignore line: [GNU C17 (Buildroot 2018.02-rc3-00393-g00b5f43b) version 9.3.0 (aarch64-buildroot-linux-gnu)]
+        ignore line: [	compiled by GNU C version 7.5.0  GMP version 6.1.2  MPFR version 3.1.6  MPC version 1.0.3  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/local/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include]
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed]
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include]
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C17 (Buildroot 2018.02-rc3-00393-g00b5f43b) version 9.3.0 (aarch64-buildroot-linux-gnu)]
+        ignore line: [	compiled by GNU C version 7.5.0  GMP version 6.1.2  MPFR version 3.1.6  MPC version 1.0.3  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: 8bb5b29ca8f7a95cc82bfa27daede47d]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_215fd.dir/CMakeCCompilerABI.c.o' '-c' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64']
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/as -v -EL -march=armv8.2-a+fp16+rcpc+dotprod -mabi=lp64 -o CMakeFiles/cmTC_215fd.dir/CMakeCCompilerABI.c.o /tmp/cc4EmEIk.s]
+        ignore line: [GNU assembler version 2.32 (aarch64-buildroot-linux-gnu) using BFD version (GNU Binutils) 2.32]
+        ignore line: [COMPILER_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/]
+        ignore line: [LIBRARY_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_215fd.dir/CMakeCCompilerABI.c.o' '-c' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64']
+        ignore line: [Linking C executable cmTC_215fd]
+        ignore line: [/home/zhuhai/github/cmake-3.27.1-linux-x86_64/bin/cmake -E cmake_link_script CMakeFiles/cmTC_215fd.dir/link.txt --verbose=1]
+        ignore line: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-gcc  -v CMakeFiles/cmTC_215fd.dir/CMakeCCompilerABI.c.o -o cmTC_215fd ]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/bin/aarch64-buildroot-linux-gnu-gcc.br_real]
+        ignore line: [COLLECT_LTO_WRAPPER=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/lto-wrapper]
+        ignore line: [Target: aarch64-buildroot-linux-gnu]
+        ignore line: [Configured with: ./configure --prefix=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --sysconfdir=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/etc --enable-static --target=aarch64-buildroot-linux-gnu --with-sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --enable-__cxa_atexit --with-gnu-ld --disable-libssp --disable-multilib --disable-decimal-float --with-gmp=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpc=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpfr=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-pkgversion='Buildroot 2018.02-rc3-00393-g00b5f43b' --with-bugurl=http://bugs.buildroot.net/ --disable-libquadmath --enable-tls --enable-threads --without-isl --without-cloog --with-abi=lp64 --with-cpu=cortex-a55 --enable-languages=c,c++ --with-build-time-tools=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/bin --enable-shared --disable-libgomp]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 9.3.0 (Buildroot 2018.02-rc3-00393-g00b5f43b) ]
+        ignore line: [COMPILER_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/]
+        ignore line: [LIBRARY_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_215fd' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64']
+        link line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/collect2 -plugin /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/liblto_plugin.so -plugin-opt=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccjy2ETi.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --eh-frame-hdr -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux -o cmTC_215fd /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crt1.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crti.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtbegin.o -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib CMakeFiles/cmTC_215fd.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtend.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crtn.o]
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccjy2ETi.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [--sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib/ld-linux-aarch64.so.1] ==> ignore
+          arg [-X] ==> ignore
+          arg [-EL] ==> ignore
+          arg [-maarch64linux] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_215fd] ==> ignore
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crt1.o] ==> obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crt1.o]
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crti.o] ==> obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crti.o]
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtbegin.o] ==> obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtbegin.o]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib]
+          arg [CMakeFiles/cmTC_215fd.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtend.o] ==> obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtend.o]
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crtn.o] ==> obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crtn.o]
+        collapse obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crt1.o] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crt1.o]
+        collapse obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crti.o] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crti.o]
+        collapse obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crtn.o] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crtn.o]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/lib64]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib64]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/lib]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib]
+        implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
+        implicit objs: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crt1.o;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crti.o;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtbegin.o;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtend.o;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crtn.o]
+        implicit dirs: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/lib64;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib64;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/lib;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-5pH9rR"
+      binary: "/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-5pH9rR"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-5pH9rR'
+        
+        Run Build Command(s): /home/zhuhai/github/cmake-3.27.1-linux-x86_64/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_435e9/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_435e9.dir/build.make CMakeFiles/cmTC_435e9.dir/build
+        make[1]: Entering directory '/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-5pH9rR'
+        Building CXX object CMakeFiles/cmTC_435e9.dir/CMakeCXXCompilerABI.cpp.o
+        /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-g++   -v -o CMakeFiles/cmTC_435e9.dir/CMakeCXXCompilerABI.cpp.o -c /home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/bin/aarch64-buildroot-linux-gnu-g++.br_real
+        Target: aarch64-buildroot-linux-gnu
+        Configured with: ./configure --prefix=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --sysconfdir=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/etc --enable-static --target=aarch64-buildroot-linux-gnu --with-sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --enable-__cxa_atexit --with-gnu-ld --disable-libssp --disable-multilib --disable-decimal-float --with-gmp=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpc=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpfr=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-pkgversion='Buildroot 2018.02-rc3-00393-g00b5f43b' --with-bugurl=http://bugs.buildroot.net/ --disable-libquadmath --enable-tls --enable-threads --without-isl --without-cloog --with-abi=lp64 --with-cpu=cortex-a55 --enable-languages=c,c++ --with-build-time-tools=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/bin --enable-shared --disable-libgomp
+        Thread model: posix
+        gcc version 9.3.0 (Buildroot 2018.02-rc3-00393-g00b5f43b) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_435e9.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64'
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/cc1plus -quiet -v -isysroot /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot -D_GNU_SOURCE /home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpbase CMakeCXXCompilerABI.cpp -mcpu=cortex-a55 -mlittle-endian -mabi=lp64 -auxbase-strip CMakeFiles/cmTC_435e9.dir/CMakeCXXCompilerABI.cpp.o -version -o /tmp/ccQKtCno.s
+        GNU C++14 (Buildroot 2018.02-rc3-00393-g00b5f43b) version 9.3.0 (aarch64-buildroot-linux-gnu)
+        	compiled by GNU C version 7.5.0, GMP version 6.1.2, MPFR version 3.1.6, MPC version 1.0.3, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/local/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0/aarch64-buildroot-linux-gnu
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0/backward
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include
+        End of search list.
+        GNU C++14 (Buildroot 2018.02-rc3-00393-g00b5f43b) version 9.3.0 (aarch64-buildroot-linux-gnu)
+        	compiled by GNU C version 7.5.0, GMP version 6.1.2, MPFR version 3.1.6, MPC version 1.0.3, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: 43dd62d5ac5fe5b6d95341f4abef67d7
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_435e9.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64'
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/as -v -EL -march=armv8.2-a+fp16+rcpc+dotprod -mabi=lp64 -o CMakeFiles/cmTC_435e9.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccQKtCno.s
+        GNU assembler version 2.32 (aarch64-buildroot-linux-gnu) using BFD version (GNU Binutils) 2.32
+        COMPILER_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/
+        LIBRARY_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_435e9.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64'
+        Linking CXX executable cmTC_435e9
+        /home/zhuhai/github/cmake-3.27.1-linux-x86_64/bin/cmake -E cmake_link_script CMakeFiles/cmTC_435e9.dir/link.txt --verbose=1
+        /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-g++  -v CMakeFiles/cmTC_435e9.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_435e9 
+        Using built-in specs.
+        COLLECT_GCC=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/bin/aarch64-buildroot-linux-gnu-g++.br_real
+        COLLECT_LTO_WRAPPER=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/lto-wrapper
+        Target: aarch64-buildroot-linux-gnu
+        Configured with: ./configure --prefix=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --sysconfdir=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/etc --enable-static --target=aarch64-buildroot-linux-gnu --with-sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --enable-__cxa_atexit --with-gnu-ld --disable-libssp --disable-multilib --disable-decimal-float --with-gmp=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpc=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpfr=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-pkgversion='Buildroot 2018.02-rc3-00393-g00b5f43b' --with-bugurl=http://bugs.buildroot.net/ --disable-libquadmath --enable-tls --enable-threads --without-isl --without-cloog --with-abi=lp64 --with-cpu=cortex-a55 --enable-languages=c,c++ --with-build-time-tools=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/bin --enable-shared --disable-libgomp
+        Thread model: posix
+        gcc version 9.3.0 (Buildroot 2018.02-rc3-00393-g00b5f43b) 
+        COMPILER_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/
+        LIBRARY_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_435e9' '-shared-libgcc' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64'
+         /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/collect2 -plugin /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/liblto_plugin.so -plugin-opt=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc3tf5ns.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --eh-frame-hdr -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux -o cmTC_435e9 /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crt1.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crti.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtbegin.o -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib CMakeFiles/cmTC_435e9.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtend.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_435e9' '-shared-libgcc' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64'
+        make[1]: Leaving directory '/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-5pH9rR'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0]
+          add: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0/aarch64-buildroot-linux-gnu]
+          add: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0/backward]
+          add: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include]
+          add: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed]
+          add: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include]
+          add: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include]
+        end of search list found
+        collapse include dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/include/c++/9.3.0]
+        collapse include dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0/aarch64-buildroot-linux-gnu] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/include/c++/9.3.0/aarch64-buildroot-linux-gnu]
+        collapse include dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0/backward] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/include/c++/9.3.0/backward]
+        collapse include dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include]
+        collapse include dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed]
+        collapse include dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/include]
+        collapse include dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include]
+        implicit include dirs: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/include/c++/9.3.0;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/include/c++/9.3.0/aarch64-buildroot-linux-gnu;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/include/c++/9.3.0/backward;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/include;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeDetermineCompilerABI.cmake:152 (message)"
+      - "/home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(aarch64-buildroot-linux-gnu-ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-5pH9rR']
+        ignore line: []
+        ignore line: [Run Build Command(s): /home/zhuhai/github/cmake-3.27.1-linux-x86_64/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_435e9/fast]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_435e9.dir/build.make CMakeFiles/cmTC_435e9.dir/build]
+        ignore line: [make[1]: Entering directory '/data/robot_speech_new/robot_speech/runtime/onnxruntime/build/CMakeFiles/CMakeScratch/TryCompile-5pH9rR']
+        ignore line: [Building CXX object CMakeFiles/cmTC_435e9.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-g++   -v -o CMakeFiles/cmTC_435e9.dir/CMakeCXXCompilerABI.cpp.o -c /home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/bin/aarch64-buildroot-linux-gnu-g++.br_real]
+        ignore line: [Target: aarch64-buildroot-linux-gnu]
+        ignore line: [Configured with: ./configure --prefix=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --sysconfdir=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/etc --enable-static --target=aarch64-buildroot-linux-gnu --with-sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --enable-__cxa_atexit --with-gnu-ld --disable-libssp --disable-multilib --disable-decimal-float --with-gmp=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpc=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpfr=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-pkgversion='Buildroot 2018.02-rc3-00393-g00b5f43b' --with-bugurl=http://bugs.buildroot.net/ --disable-libquadmath --enable-tls --enable-threads --without-isl --without-cloog --with-abi=lp64 --with-cpu=cortex-a55 --enable-languages=c,c++ --with-build-time-tools=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/bin --enable-shared --disable-libgomp]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 9.3.0 (Buildroot 2018.02-rc3-00393-g00b5f43b) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_435e9.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64']
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/cc1plus -quiet -v -isysroot /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot -D_GNU_SOURCE /home/zhuhai/github/cmake-3.27.1-linux-x86_64/share/cmake-3.27/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpbase CMakeCXXCompilerABI.cpp -mcpu=cortex-a55 -mlittle-endian -mabi=lp64 -auxbase-strip CMakeFiles/cmTC_435e9.dir/CMakeCXXCompilerABI.cpp.o -version -o /tmp/ccQKtCno.s]
+        ignore line: [GNU C++14 (Buildroot 2018.02-rc3-00393-g00b5f43b) version 9.3.0 (aarch64-buildroot-linux-gnu)]
+        ignore line: [	compiled by GNU C version 7.5.0  GMP version 6.1.2  MPFR version 3.1.6  MPC version 1.0.3  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/local/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0]
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0/aarch64-buildroot-linux-gnu]
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include/c++/9.3.0/backward]
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include]
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include-fixed]
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/include]
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C++14 (Buildroot 2018.02-rc3-00393-g00b5f43b) version 9.3.0 (aarch64-buildroot-linux-gnu)]
+        ignore line: [	compiled by GNU C version 7.5.0  GMP version 6.1.2  MPFR version 3.1.6  MPC version 1.0.3  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: 43dd62d5ac5fe5b6d95341f4abef67d7]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_435e9.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64']
+        ignore line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/as -v -EL -march=armv8.2-a+fp16+rcpc+dotprod -mabi=lp64 -o CMakeFiles/cmTC_435e9.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccQKtCno.s]
+        ignore line: [GNU assembler version 2.32 (aarch64-buildroot-linux-gnu) using BFD version (GNU Binutils) 2.32]
+        ignore line: [COMPILER_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/]
+        ignore line: [LIBRARY_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_435e9.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64']
+        ignore line: [Linking CXX executable cmTC_435e9]
+        ignore line: [/home/zhuhai/github/cmake-3.27.1-linux-x86_64/bin/cmake -E cmake_link_script CMakeFiles/cmTC_435e9.dir/link.txt --verbose=1]
+        ignore line: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-g++  -v CMakeFiles/cmTC_435e9.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_435e9 ]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/bin/aarch64-buildroot-linux-gnu-g++.br_real]
+        ignore line: [COLLECT_LTO_WRAPPER=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/lto-wrapper]
+        ignore line: [Target: aarch64-buildroot-linux-gnu]
+        ignore line: [Configured with: ./configure --prefix=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --sysconfdir=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/etc --enable-static --target=aarch64-buildroot-linux-gnu --with-sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --enable-__cxa_atexit --with-gnu-ld --disable-libssp --disable-multilib --disable-decimal-float --with-gmp=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpc=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-mpfr=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host --with-pkgversion='Buildroot 2018.02-rc3-00393-g00b5f43b' --with-bugurl=http://bugs.buildroot.net/ --disable-libquadmath --enable-tls --enable-threads --without-isl --without-cloog --with-abi=lp64 --with-cpu=cortex-a55 --enable-languages=c,c++ --with-build-time-tools=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/bin --enable-shared --disable-libgomp]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 9.3.0 (Buildroot 2018.02-rc3-00393-g00b5f43b) ]
+        ignore line: [COMPILER_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/bin/]
+        ignore line: [LIBRARY_PATH=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/:/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_435e9' '-shared-libgcc' '-mcpu=cortex-a55' '-mlittle-endian' '-mabi=lp64']
+        link line: [ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/collect2 -plugin /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/liblto_plugin.so -plugin-opt=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc3tf5ns.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot --eh-frame-hdr -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux -o cmTC_435e9 /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crt1.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crti.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtbegin.o -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64 -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib -L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib CMakeFiles/cmTC_435e9.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtend.o /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crtn.o]
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/libexec/gcc/aarch64-buildroot-linux-gnu/9.3.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cc3tf5ns.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--sysroot=/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib/ld-linux-aarch64.so.1] ==> ignore
+          arg [-X] ==> ignore
+          arg [-EL] ==> ignore
+          arg [-maarch64linux] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_435e9] ==> ignore
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crt1.o] ==> obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crt1.o]
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crti.o] ==> obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crti.o]
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtbegin.o] ==> obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtbegin.o]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib]
+          arg [-L/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib] ==> dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib]
+          arg [CMakeFiles/cmTC_435e9.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtend.o] ==> obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtend.o]
+          arg [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crtn.o] ==> obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crtn.o]
+        collapse obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crt1.o] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crt1.o]
+        collapse obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crti.o] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crti.o]
+        collapse obj [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64/crtn.o] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crtn.o]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib/../lib64] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/lib64]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib/../lib64] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib64]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib/../lib64] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/../../../../aarch64-buildroot-linux-gnu/lib] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/lib]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib]
+        collapse library dir [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib] ==> [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crt1.o;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crti.o;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtbegin.o;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/crtend.o;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64/crtn.o]
+        implicit dirs: [/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/lib64;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib64;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib64;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/lib;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/lib;/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/lib]
+        implicit fwks: []
+      
+      
+...

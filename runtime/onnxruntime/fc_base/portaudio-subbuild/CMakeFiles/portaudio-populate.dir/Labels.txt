@@ -1,0 +1,14 @@
+# Target labels
+ portaudio-populate
+# Source files and their labels
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-subbuild/CMakeFiles/portaudio-populate
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-subbuild/CMakeFiles/portaudio-populate.rule
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-subbuild/CMakeFiles/portaudio-populate-complete.rule
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-subbuild/portaudio-populate-prefix/src/portaudio-populate-stamp/portaudio-populate-build.rule
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-subbuild/portaudio-populate-prefix/src/portaudio-populate-stamp/portaudio-populate-configure.rule
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-subbuild/portaudio-populate-prefix/src/portaudio-populate-stamp/portaudio-populate-download.rule
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-subbuild/portaudio-populate-prefix/src/portaudio-populate-stamp/portaudio-populate-install.rule
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-subbuild/portaudio-populate-prefix/src/portaudio-populate-stamp/portaudio-populate-mkdir.rule
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-subbuild/portaudio-populate-prefix/src/portaudio-populate-stamp/portaudio-populate-patch.rule
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-subbuild/portaudio-populate-prefix/src/portaudio-populate-stamp/portaudio-populate-test.rule
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-subbuild/portaudio-populate-prefix/src/portaudio-populate-stamp/portaudio-populate-update.rule

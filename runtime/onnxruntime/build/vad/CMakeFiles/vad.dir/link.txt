@@ -1,0 +1,2 @@
+/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-ar qc libvad.a CMakeFiles/vad.dir/vad.cc.o
+/home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/usr/bin/aarch64-buildroot-linux-gnu-ranlib libvad.a

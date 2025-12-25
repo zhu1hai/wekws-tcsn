@@ -1,0 +1,31 @@
+CMakeFiles/vui.dir/vqe/speech_win.cpp.o: \
+ /data/robot_speech_new/robot_speech/runtime/onnxruntime/vqe/speech_win.cpp \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/stdc-predef.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/stdio.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/libc-header-start.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/features.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/sys/cdefs.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/wordsize.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/long-double.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/gnu/stubs.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/gnu/stubs-lp64.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include/stddef.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include/stdarg.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/types.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/timesize.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/typesizes.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/time64.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/types/__fpos_t.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/types/__mbstate_t.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/types/__fpos64_t.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/types/__FILE.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/types/FILE.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/types/struct_FILE.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/types/cookie_io_functions_t.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/stdio_lim.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/sys_errlist.h \
+ /data/robot_speech_new/robot_speech/runtime/onnxruntime/vqe/inc/speech_win.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include/stdbool.h \
+ /data/robot_speech_new/robot_speech/runtime/onnxruntime/vqe/inc/conj_fwin_320.txt \
+ /data/robot_speech_new/robot_speech/runtime/onnxruntime/vqe/inc/conj_fwin_480.txt \
+ /data/robot_speech_new/robot_speech/runtime/onnxruntime/vqe/inc/conj_fwin_512.txt

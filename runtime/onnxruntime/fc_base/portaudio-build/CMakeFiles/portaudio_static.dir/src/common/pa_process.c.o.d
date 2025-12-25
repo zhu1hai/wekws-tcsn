@@ -1,0 +1,22 @@
+/data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-build/CMakeFiles/portaudio_static.dir/src/common/pa_process.c.o: \
+ /data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-src/src/common/pa_process.c \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/stdc-predef.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/assert.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/features.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/sys/cdefs.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/wordsize.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/long-double.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/gnu/stubs.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/gnu/stubs-lp64.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/string.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/libc-header-start.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/lib/gcc/aarch64-buildroot-linux-gnu/9.3.0/include/stddef.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/types/locale_t.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/bits/types/__locale_t.h \
+ /home/zhuhai/RK356x/rk356x/buildroot/output/rockchip_rk3566/host/aarch64-buildroot-linux-gnu/sysroot/usr/include/strings.h \
+ /data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-src/src/common/pa_process.h \
+ /data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-src/include/portaudio.h \
+ /data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-src/src/common/pa_converters.h \
+ /data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-src/src/common/pa_dither.h \
+ /data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-src/src/common/pa_types.h \
+ /data/robot_speech_new/robot_speech/runtime/onnxruntime/fc_base/portaudio-src/src/common/pa_util.h
